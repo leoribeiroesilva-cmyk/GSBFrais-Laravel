@@ -2,7 +2,7 @@
 
 @section('content')
     <div class="container">
-        <h1>liste des employes</h1>
+        <h1>liste des frais hors forfait</h1>
     </div>
     <table class="table table-bordered table-striped">
         <thead>
@@ -20,7 +20,7 @@
                 <td>{{$fraiHF->lib_fraishorsforfait}}</td>
                 <td>{{$fraiHF->montant_fraishorsforfait}}</td>
                 <td><a href="{{url('/editerFraisHF/'.$fraiHF->id_fraishorsforfait)}}" class="btn btn-primary ">Modifier</a></td>
-                <td><a href="" class="btn btn-danger " id="suppr"
+                <td><a href="{{url('/supprimerFraisHF/'.$fraiHF->id_fraishorsforfait)}}" class="btn btn-danger " id="suppr"
                     onclick="return confirm ('Supprimer cette frais hors forfait')">
                         Supprimé
                     </a></td>
@@ -31,5 +31,5 @@
             <td>{{ $totalHF }}</td>
         </tr>
     </table>
-    <a href="{{ url('/ajo') }}"></a>
+    <a class="btn btn-primary" href="{{ url('/ajouterFraisHF/'.$frais->id_frais) }}">Ajouté un frais hors forfait</a>
 @endsection

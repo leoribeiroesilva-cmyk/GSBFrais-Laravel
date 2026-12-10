@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Etat;
 use App\Models\Frais;
+use App\Services\FraisHFService;
 use App\Services\FraisService;
 use Exception;
 use Illuminate\Http\Request;

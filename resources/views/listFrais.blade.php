@@ -2,7 +2,7 @@
 
 @section('content')
     <div class="container">
-        <h1>liste des employes</h1>
+        <h1>liste des frais</h1>
     </div>
     <table class="table table-bordered table-striped">
         <thead>
