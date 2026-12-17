@@ -4,3 +4,6 @@ body {
 #suppr{
     float: right;
 }
+.hidden-label {
+    display: none;
+}

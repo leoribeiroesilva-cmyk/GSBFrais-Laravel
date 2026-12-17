@@ -8,17 +8,17 @@
                 Modification
             @else
                 Ajout
-            @endif fiche d'un frais hors forfait
+            @endif d'une fiche de frais hors forfait
         </h1>
         <div class="col-md-12 card card-body bg-light">
-            <div class="form-group">
-                <label class="col-md-3 hiding">Identifiant :</label>
+            <div class="form-group ">
+                <label class="col-md-3 hidden-label">Identifiant :</label>
                 <div class="col-md-6">
                     <input type="hidden" name="id" value="{{ $id }}" required>
                 </div>
             </div>
             <div class="form-group">
-                <label class="col-md-3 hiding">IdentifiantHF :</label>
+                <label class="col-md-3 hidden-label">IdentifiantHF :</label>
                 <div class="col-md-6">
                     <input type="hidden" name="idHF" value="{{ $fraisHF->id_fraishorsforfait }}" required>
                 </div>
@@ -47,7 +47,7 @@
                         Valider
                     </button>
                     <button type="button" class="btn btn-secondary"
-                            onclick="if (confirm('Annuler la saisie ?')) window.location='{{ url('/listerFraisHF/{id}') }}';">
+                            onclick="if (confirm('Annuler la saisie ?')) window.location='{{ url('/listerFraisHF/'.$id) }}';">
                         Annuler
                     </button>
                 </div>

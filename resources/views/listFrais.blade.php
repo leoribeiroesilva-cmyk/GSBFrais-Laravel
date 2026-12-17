@@ -2,7 +2,7 @@
 
 @section('content')
     <div class="container">
-        <h1>liste des frais</h1>
+        <h1>Liste des fiches de frais</h1>
     </div>
     <table class="table table-bordered table-striped">
         <thead>
@@ -22,7 +22,7 @@
                 <td>{{$fiche->anneemois}}</td>
                 <td>{{$fiche->titre}}</td>
                 <td>{{$fiche->datemodification}}</td>
-                <td></td>
+                <td>{{$fiche->totalHF}}</td>
                 <td>{{$fiche->nbjustificatifs}}</td>
                 <td>{{$fiche->montantvalide}}</td>
                 <td>{{$fiche->lib_etat}}</td>

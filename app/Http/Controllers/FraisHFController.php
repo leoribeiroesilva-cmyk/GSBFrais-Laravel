@@ -28,6 +28,7 @@ class FraisHFController extends Controller
         try {
             $fraisHF = new FraisHF();
             $fraisHF->date_fraishorsforfait = date("Y-m-d");
+
             return view('formFraisHF',compact('id', 'fraisHF'));
         } catch (Exception $exception){
             return view('error', compact('exception'));
@@ -76,8 +77,11 @@ class FraisHFController extends Controller
     {
         try {
             $serviceHF = new FraisHFService();
+            $fraisHF = $serviceHF->getFraisHF($idHF);
+            $id = $fraisHF->id_frais;
+
             $serviceHF->deleteFraisHF($idHF);
-            return redirect('/');
+            return redirect('/listerFraisHF/'.$id);
         } catch (Exception $exception){
                 return view('error', compact('exception'));
         }

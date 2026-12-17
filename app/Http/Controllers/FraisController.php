@@ -19,6 +19,11 @@ class FraisController extends Controller
             $services = new FraisService();
             $id_visiteur = session('id_visiteur');
             $fiches = $services->getListFrais($id_visiteur);
+            $serviceHF = new FraisHFService();
+            foreach ($fiches as $fiche) {
+                $fiche->totalHF = $serviceHF->getTotalHF($fiche->id_frais);
+            }
+
             return view('listFrais', compact('fiches'));
         } catch (Exception $exception){
             return view('error', compact('exception'));

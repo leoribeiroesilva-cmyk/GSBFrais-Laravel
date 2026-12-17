@@ -7,7 +7,7 @@
         <h1>@if($frais->id_frais) Modification @else Ajout @endif Fiche de frais</h1>
         <div class="col-md-12 card card-body bg-light">
             <div class="form-group">
-                <label class="col-md-3" >Identifiant :</label>
+                <label class="col-md-3 hidden-label" >Identifiant :</label>
                 <div class="col-md-6">
                     <input type="hidden" name="id" value="{{ $frais->id_frais }}" required>
                 </div>
@@ -62,7 +62,7 @@
                         Valider
                     </button>
                     <button type="button" class="btn btn-secondary"
-                            onclick="if (confirm('Annuler la saisie ?')) window.location='{{ url('/') }}'; ">
+                            onclick="if (confirm('Annuler la saisie ?')) window.location='{{ url('/listerFrais') }}'; ">
                         Annuler
                     </button>
                     @if($frais->id_frais)
